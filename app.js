@@ -52,9 +52,9 @@
       action: "看源码 GitHub"
     },
     9: {
-      play: "在线试玩从零搭的网页第一人称射击游戏；另带 iOS 用药提醒 App。",
-      primaryLabel: "medcue-ios",
-      action: "看 medcue-ios GitHub"
+      play: "浏览器 FPS：自定义枪械、多人联机，3 张地图、4 种模式、2 种天气。",
+      primaryLabel: "在线体验（临时）",
+      action: "在线体验（临时）"
     }
   };
 

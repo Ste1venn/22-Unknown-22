@@ -31,6 +31,23 @@
       "attending": true
     },
     {
+      "no": 9,
+      "name": "GWYY",
+      "title": "不冻港 — 网页端第一人称射击游戏",
+      "summary": "最近简单做的浏览器 FPS 小游戏：支持自定义枪械与多人联机，已有三张地图、四种模式和两种天气；玩家和 AI 都拥有现代主流 FPS 的身法能力体验；游戏约 23MB。",
+      "tags": ["在线 Demo", "游戏", "多人联机"],
+      "links": [
+        {"label": "在线体验（临时）", "url": "https://47.96.79.154/ice-free-port/"},
+        {"label": "GitHub", "url": "https://github.com/Gavin8233841/medcue-ios"}
+      ],
+      "images": [
+        {"src": "/works/gwyy-1.webp", "alt": "不冻港 雨夜港区实机画面"},
+        {"src": "/works/gwyy-2.webp", "alt": "不冻港 雪原极光哨站"},
+        {"src": "/works/gwyy-3.webp", "alt": "不冻港 主界面"}
+      ],
+      "attending": true
+    },
+    {
       "no": 1,
       "name": "zeyumike",
       "title": "DexFLEX — 机器人灵巧手通用控制器",
@@ -110,17 +127,6 @@
       "tags": ["开源代码"],
       "links": [
         {"label": "GitHub", "url": "https://github.com/zhan43000-ops/pico-secret-garden-app-liz"}
-      ],
-      "attending": true
-    },
-    {
-      "no": 9,
-      "name": "GWYY",
-      "title": "不冻港 — 网页端第一人称射击游戏",
-      "summary": "空闲时间从零到一 Vibe coding 的网页端 FPS，本体约 23MB，纯程序化建模。另带来原生 iOS App medcue-ios（长期用药人群设计，中国高校计算机大赛国三）。",
-      "tags": ["在线 Demo", "独立作品"],
-      "links": [
-        {"label": "medcue-ios", "url": "https://github.com/Gavin8233841/medcue-ios"}
       ],
       "attending": true
     },

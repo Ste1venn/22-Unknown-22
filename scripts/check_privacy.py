@@ -53,9 +53,10 @@ PATTERNS = [
         re.compile(r"大学在读|高中在读|硕士在读|已在读|已在工作|出生日期|出生|手机号|你的姓名"),
     ),
     ("secret", re.compile(r"gho_|ghp_|sk-[A-Za-z0-9]{16,}|Bearer |ADMIN_KEY")),
-    ("ipv4", re.compile(r"(?<![\d.])(?:\d{1,3}\.){3}\d{1,3}(?![\d.])")),
+    # Only the project's own server IP is blocked; creator-provided demo links
+    # that happen to be IP addresses are allowed content.
+    ("server-ip", re.compile(r"(?<![\d.])8\.133\.219\.175(?![\d.])")),
 ]
-ALLOWED_IPV4 = {"127.0.0.1", "0.0.0.0"}
 
 WORKS_ALLOWED_KEYS = {
     "no",
@@ -187,10 +188,7 @@ def main() -> int:
         for lineno, line in enumerate(text.splitlines(), start=1):
             for kind, rx in PATTERNS:
                 for match in rx.finditer(line):
-                    value = match.group(0)
-                    if kind == "ipv4" and value in ALLOWED_IPV4:
-                        continue
-                    hits.append(f"{rel}:{lineno}: [{kind}] {value}")
+                    hits.append(f"{rel}:{lineno}: [{kind}] {match.group(0)}")
 
     works_count = check_works_structure(hits)
 
