@@ -55,6 +55,11 @@
       play: "浏览器 FPS：自定义枪械、多人联机，3 张地图、4 种模式、2 种天气。",
       primaryLabel: "在线体验（临时）",
       action: "在线体验（临时）"
+    },
+    18: {
+      play: "AhaKey：语音指挥 AI 编程与 Agent 集群的开放硬件键盘。",
+      primaryLabel: "AhaKey GitHub",
+      action: "AhaKey GitHub"
     }
   };
 

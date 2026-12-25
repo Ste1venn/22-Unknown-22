@@ -48,6 +48,26 @@
       "attending": true
     },
     {
+      "no": 18,
+      "name": "4n0n3FB",
+      "title": "AhaKey — 面向 AI 编程与桌面工作流的开放硬件",
+      "summary": "面向 AI 编程与桌面工作流的开放硬件项目：把键盘、语音输入、AI coding agent、桌面状态反馈和社区 workflow 连接起来，让开发者更自然地控制 Claude、Cursor、Codex 等 AI 编程工具，或进一步指挥 Agent 集群。不只卖键盘，长期建设「硬件入口 → 官方桌面客户端 → AhaKey Developer Kit → 第三方客户端 / SDK 二创 / 自定义 HEX → Awesome AhaKey 社区项目 → 更深度共创与路线图反馈」。",
+      "tags": ["硬件原型", "Agent", "开放硬件"],
+      "links": [
+        {"label": "AhaKey GitHub", "url": "https://github.com/AhakeyAI"},
+        {"label": "desktop", "url": "https://github.com/AhakeyAI/desktop"},
+        {"label": "ahakey-studio", "url": "https://github.com/AhakeyAI/ahakey-studio"},
+        {"label": "个人 GitHub", "url": "https://github.com/ZephyrKeXiner"}
+      ],
+      "images": [
+        {"src": "/works/ahakey-1.webp", "alt": "AhaKey 海报"},
+        {"src": "/works/ahakey-2.webp", "alt": "AhaKey 键盘与可换轴体模块"},
+        {"src": "/works/ahakey-3.webp", "alt": "AhaKey X2 海报"},
+        {"src": "/works/ahakey-4.webp", "alt": "AhaKey 透明机身海报"}
+      ],
+      "attending": true
+    },
+    {
       "no": 1,
       "name": "zeyumike",
       "title": "DexFLEX — 机器人灵巧手通用控制器",
@@ -219,19 +239,6 @@
       "summary": "芯片自动设计方向。",
       "tags": ["芯片", "在研"],
       "links": [],
-      "attending": true
-    },
-    {
-      "no": 18,
-      "name": "4n0n3FB",
-      "title": "AhaKey — 语音指挥 Agent 集群的键盘外设",
-      "summary": "动动嘴就能指挥 Agent 集群的辅助键盘外设：把大量的想法快速变成现实，不必被慢速的键盘输入拖住。",
-      "tags": ["硬件原型", "Agent"],
-      "links": [
-        {"label": "desktop", "url": "https://github.com/AhakeyAI/desktop"},
-        {"label": "ahakey-studio", "url": "https://github.com/AhakeyAI/ahakey-studio"},
-        {"label": "GitHub", "url": "https://github.com/ZephyrKeXiner"}
-      ],
       "attending": true
     },
     {
