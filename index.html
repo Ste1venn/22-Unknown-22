@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SP1 × 22 Unknown 22 · 现场作品与投票</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%230D0D0F'/%3E%3Ctext x='16' y='15' font-family='monospace' font-size='13' font-weight='700' fill='%23F6F6F4' text-anchor='middle'%3E22%3C/text%3E%3Crect x='6' y='18' width='20' height='1' fill='%23999999'/%3E%3Ctext x='16' y='27' font-family='monospace' font-size='8' font-weight='700' fill='%23F6F6F4' text-anchor='middle'%3ESP1%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="home" id="top">
+  <header class="topbar home-topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <a href="#top" class="brand" aria-label="SP1 × 22 Unknown 22 回到顶部">
+          <img class="brand-logo" src="/sp1-logo.png" alt="SP1" width="50" height="27" />
+          <span class="brand-name">× 22 Unknown 22</span>
+        </a>
+      </div>
+
+      <div class="topbar-right">
+        <button id="open-ranking-btn" type="button" class="topbar-btn topbar-rank-btn" aria-controls="ranking-sheet" aria-expanded="false">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span>榜单</span>
+          <span id="topbar-votes-badge" class="topbar-rank-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="home-main">
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="hero-kicker mono">SP1 · 22 Unknown 22 · 2026.12.27</p>
+      <h1 id="hero-title" class="hero-title">22 Unknown 22</h1>
+      <p class="hero-lede">不做 PPT，只看能跑起来的东西。</p>
+      <p class="hero-meta mono"><span>时间 14:00–15:30</span><span class="hero-sep" aria-hidden="true">｜</span><span>地点 上海（入选后通知具体地址）</span><span class="hero-sep" aria-hidden="true">｜</span><span>闭门 · 免费</span></p>
+      <p class="hero-flow mono">开场 → 每人 1 分钟 Pitch → 自由交流 30–60 分钟 → 投票 → 颁奖合影</p>
+      <p class="hero-rules">点开作品先体验，回来后投出最喜欢的一件（每台设备 1 票，可改投）；票数实时汇总，现场按票数排出 1、2、3 名。</p>
+      <p class="hero-cta"><a class="hero-anchor mono" href="#works">开始看作品 ↓</a></p>
+    </section>
+
+    <section id="works" class="works-section" aria-labelledby="works-heading">
+      <div class="works-head">
+        <h2 id="works-heading" class="works-title">现场作品</h2>
+        <p class="works-sub">点开体验，回来投票 · 每人一票，可改投</p>
+      </div>
+
+      <div id="works-grid" class="work-list" role="list"></div>
+
+      <div class="absent-section">
+        <p class="absent-label">无法到场</p>
+        <div id="absent-grid" class="work-list work-list-absent" role="list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer home-footer">
+    <div class="footer-inner">
+      <span class="footer-brand">SP1 × 22 Unknown 22</span>
+      <div class="footer-links">
+        <a class="footer-link" href="https://luma.com/tdlzzrzs" target="_blank" rel="noopener">Luma 活动页 ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 按需打开的实时榜单抽屉（/#ranking 直接打开时自动展开） -->
+  <div id="sheet-backdrop" class="sheet-backdrop" aria-hidden="true"></div>
+  <aside id="ranking-sheet" class="rank-sheet" role="dialog" aria-modal="true" aria-labelledby="ranking-sheet-title" aria-hidden="true">
+    <div class="rank-sheet-head">
+      <div>
+        <h2 id="ranking-sheet-title" class="rank-sheet-title">实时票数排行</h2>
+        <span class="rank-sheet-sub">每人一票可改投 · 每 4 秒同步</span>
+      </div>
+      <button id="close-ranking-btn" type="button" class="rank-sheet-close" aria-label="关闭榜单">关闭 ×</button>
+    </div>
+    <div class="rank-sheet-stats">
+      <div class="sheet-stat">
+        <span class="sheet-stat-label">总票数</span>
+        <strong id="total-votes" class="sheet-stat-value">0</strong>
+      </div>
+      <div class="sheet-stat">
+        <span class="sheet-stat-label">已投票观众</span>
+        <strong id="total-voters" class="sheet-stat-value">0</strong>
+      </div>
+    </div>
+    <div class="rank-sheet-body">
+      <div id="leaderboard-empty" class="rank-sheet-empty" style="display:none;">尚无投票，去投下第一票吧。</div>
+      <div id="leaderboard" class="leaderboard"></div>
+    </div>
+  </aside>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

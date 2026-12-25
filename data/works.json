@@ -1,0 +1,256 @@
+{
+  "event": {
+    "name": "22 Unknown 22",
+    "subtitle": "青年作品闭门聚会",
+    "tagline": "不做 PPT，只看能跑起来的东西",
+    "date": "2026.12.27（周日）14:00–15:30",
+    "place": "上海（入选后通知具体地址）",
+    "audience": "22 位 16–22 岁创作者",
+    "duration": "90 分钟 · 免费闭门邀请",
+    "flow": ["1' Pitch", "自由试玩", "投票颁奖"],
+    "kinds": ["在线 Demo", "开源代码", "硬件原型", "独立作品"],
+    "luma": "https://luma.com/tdlzzrzs"
+  },
+  "works": [
+    {
+      "no": 3,
+      "name": "Ray",
+      "title": "立直麻将计分板 riichi-scoreboard",
+      "summary": "为线下日麻做的「大屏主控台 + 手机遥控」实时计分工具，还支持拍照算手牌，解决日麻新手算番算符难、点棒记账乱、场供算不清的痛点。",
+      "tags": ["在线 Demo", "开源代码", "拍照算点"],
+      "links": [
+        {"label": "在线体验", "url": "https://riichi.ruivon.cn/"},
+        {"label": "GitHub", "url": "https://github.com/BH4HPA/riichi-scoreboard"},
+        {"label": "演示视频", "url": "https://static.r-ay.cn/ray-class-revival/click-to-black.mp4"},
+        {"label": "个人站", "url": "https://r-ay.cn"}
+      ],
+      "images": [
+        {"src": "/works/ray-tv.webp", "alt": "立直麻将计分板大屏主控台"},
+        {"src": "/works/ray-phone.webp", "alt": "手机拍照算点数"}
+      ],
+      "attending": true
+    },
+    {
+      "no": 1,
+      "name": "zeyumike",
+      "title": "DexFLEX — 机器人灵巧手通用控制器",
+      "summary": "结合触觉感知、生成式模型与 World Model，让机械手像人一样完成握锤、拧螺丝这类需要下意识调整握姿的动作；工作被 CoRL 2026 接收。",
+      "tags": ["硬件原型", "在线 Demo"],
+      "links": [
+        {"label": "项目主页", "url": "https://dex-flex.github.io/"},
+        {"label": "个人站", "url": "http://zeyumike.com"}
+      ],
+      "attending": true
+    },
+    {
+      "no": 2,
+      "name": "Tom_Chicken",
+      "title": "PlateRelay — 共享 3D 打印机开源平台",
+      "summary": "面向黑客松、创客空间和高校实验室的共享打印场景：多机集中管控、可审计的审核调度和成品交付，把用户和物理打印设备隔离开。另带来 AdventureX 26 获奖作品 PinVerse 智能吧唧架。",
+      "tags": ["开源代码", "在线 Demo", "硬件原型"],
+      "links": [
+        {"label": "PlateRelay", "url": "https://platerelay.app"},
+        {"label": "GitHub", "url": "https://github.com/PlateRelay/PlateRelay"},
+        {"label": "PinVerse 笔记", "url": "https://xhslink.com/o/2xfXZsq52Oo"}
+      ],
+      "attending": true
+    },
+    {
+      "no": 4,
+      "name": "Daniel",
+      "title": "棋童 chesstong.top",
+      "summary": "面向低龄初学者的国际象棋学习网站，把走法小游戏、习题讲解和对战放在一起；接入 Stockfish 与千问模型，并加入棋盘数据和合法走法校验避免 AI 编造走法。已在重庆渝中区国际象棋协会小规模使用。",
+      "tags": ["在线 Demo", "开源代码"],
+      "links": [
+        {"label": "网站", "url": "https://chesstong.top"},
+        {"label": "GitHub", "url": "https://github.com/nianqian639-art/chesstong"}
+      ],
+      "attending": true
+    },
+    {
+      "no": 5,
+      "name": "Benjamin",
+      "title": "3.2MB 本地翻译模型",
+      "summary": "经 int8 量化后仅 3.2MB 的小体积本地翻译模型，loss 1.9；暂无在线 demo 与仓库，正在考虑开源。",
+      "tags": ["独立作品"],
+      "links": [
+        {"label": "B站", "url": "https://b23.tv/LQSNaVy"},
+        {"label": "GitHub", "url": "http://github.com/jes-benjamin/"},
+        {"label": "博客", "url": "https://jesblog.uzens.cc.cd/"}
+      ],
+      "attending": false
+    },
+    {
+      "no": 6,
+      "name": "yyxfrank",
+      "title": "FocusCard — STEM 闪卡与知识复盘系统",
+      "summary": "面向计算机、数学等 STEM 学科的跨平台学习工具，Web + Mobile 双端：分屏编辑器左侧写 Markdown/LaTeX、右侧实时渲染，支持 KaTeX、卡组管理与长期复习追踪。",
+      "tags": ["在线 Demo", "开源代码"],
+      "links": [
+        {"label": "GitHub", "url": "https://github.com/yyxfrank"}
+      ],
+      "attending": true
+    },
+    {
+      "no": 7,
+      "name": "ada",
+      "title": "fe moster 可视化音乐播放器",
+      "summary": "一个带可视化效果的网页音乐播放器。",
+      "tags": ["在线 Demo"],
+      "links": [
+        {"label": "个人主页", "url": "https://2292576833.github.io/"}
+      ],
+      "attending": true
+    },
+    {
+      "no": 8,
+      "name": "zhan43000-ops",
+      "title": "pico-secret-garden-app",
+      "summary": "Pico 上的秘密花园应用，报名提交了仓库链接，现场展示。",
+      "tags": ["开源代码"],
+      "links": [
+        {"label": "GitHub", "url": "https://github.com/zhan43000-ops/pico-secret-garden-app-liz"}
+      ],
+      "attending": true
+    },
+    {
+      "no": 9,
+      "name": "GWYY",
+      "title": "不冻港 — 网页端第一人称射击游戏",
+      "summary": "空闲时间从零到一 Vibe coding 的网页端 FPS，本体约 23MB，纯程序化建模。另带来原生 iOS App medcue-ios（长期用药人群设计，中国高校计算机大赛国三）。",
+      "tags": ["在线 Demo", "独立作品"],
+      "links": [
+        {"label": "medcue-ios", "url": "https://github.com/Gavin8233841/medcue-ios"}
+      ],
+      "attending": true
+    },
+    {
+      "no": 10,
+      "name": "Cone-2540",
+      "title": "滑索机器人 & RoboMaster 双臂工程机器人",
+      "summary": "沿索道运行、具备喷灌/运输/检视功能的滑索机器人（可带实物到场）；另有 RoboMaster 双臂工程机器人、纯 3D 打印炮塔、四足涡喷探月机器人，以及《明日方舟：终末地》产线规划求解器可现场演示。",
+      "tags": ["机器人", "硬件原型", "现场演示"],
+      "links": [
+        {"label": "GitHub", "url": "https://github.com/Cone-2540"},
+        {"label": "小红书", "url": "https://www.xiaohongshu.com/user/profile/6ae72c1c0000000005006404"}
+      ],
+      "attending": true
+    },
+    {
+      "no": 11,
+      "name": "lingquan11",
+      "title": "ArgProgress — 测量 AI 的可见进度",
+      "summary": "AI 调用工具、传长参数时界面几秒没动静，用户分不清卡住还是在跑。ArgProgress 用 62 格配置、124 条原始事件测这段可见进度，现场本地回放，逐字可见与整段刷新可对比、数据可当场复算。",
+      "tags": ["工具", "现场演示"],
+      "links": [
+        {"label": "GitHub", "url": "https://github.com/lingquan11"}
+      ],
+      "attending": true
+    },
+    {
+      "no": 12,
+      "name": "Henry",
+      "title": "Ghostbust-Hotline",
+      "summary": "Elm 写的一款 2D 俯视地牢射击游戏。",
+      "tags": ["游戏", "开源"],
+      "links": [
+        {"label": "GitHub", "url": "https://github.com/FuFu-Official/Ghostbust-Hotline"},
+        {"label": "更多仓库", "url": "https://github.com/FuFu-Official?tab=repositories"}
+      ],
+      "attending": true
+    },
+    {
+      "no": 13,
+      "name": "x7k2m",
+      "title": "Vibe Records — 听歌学语言",
+      "summary": "为在 KTV 只能乱唱外语歌的人做的听歌学语言网站。内置日/法双语，可抓网易云曲库与歌词翻译，智能识别断句、词组与难度，并可接 API 生成文化涵义分析。",
+      "tags": ["在线 Demo", "语言学习"],
+      "links": [
+        {"label": "Vibe Records", "url": "https://music.yzgl.work/"},
+        {"label": "个人主页", "url": "https://x7k2m.yzgl.work/#/"}
+      ],
+      "attending": true
+    },
+    {
+      "no": 14,
+      "name": "aikangly",
+      "title": "3D 游戏 — Moon",
+      "summary": "一款网页 3D 游戏，在线可玩。",
+      "tags": ["游戏", "在线 Demo"],
+      "links": [
+        {"label": "在线试玩", "url": "https://aikangly.com/moon/"}
+      ],
+      "attending": true
+    },
+    {
+      "no": 15,
+      "name": "Aletheia",
+      "title": "小珠 · 个人形象管理智能体 / 锅边小怪 Cookmon",
+      "summary": "两个 AI 智能体产品：小珠做个人形象管理，锅边小怪 Cookmon 面向厨房场景；此前做过华为系统级 OS Agent 交互设计。",
+      "tags": ["AI 产品", "智能体"],
+      "links": [
+        {"label": "小珠", "url": "https://hcncmho2lkl5.feishu.cn/wiki/DLtawbEnuiyMA3k6uIvcaUVDn5e"},
+        {"label": "Cookmon", "url": "https://hcncmho2lkl5.feishu.cn/wiki/PXaawC7X6ifsTMkE3p6c9n7MnP8"},
+        {"label": "OS Agent 演示", "url": "https://youtu.be/xrIfxKnDuhI"}
+      ],
+      "attending": true
+    },
+    {
+      "no": 16,
+      "name": "quin",
+      "title": "GEO（生成式引擎优化）工具",
+      "summary": "本地已构建一半的 GEO 项目，现场聊；其余作品在 GitHub。",
+      "tags": ["GEO", "在研"],
+      "links": [
+        {"label": "GitHub", "url": "https://github.com/zik-wang"}
+      ],
+      "attending": true
+    },
+    {
+      "no": 17,
+      "name": "lzhou120",
+      "title": "芯片自动设计",
+      "summary": "芯片自动设计方向。",
+      "tags": ["芯片", "在研"],
+      "links": [],
+      "attending": true
+    },
+    {
+      "no": 18,
+      "name": "4n0n3FB",
+      "title": "AhaKey — 语音指挥 Agent 集群的键盘外设",
+      "summary": "动动嘴就能指挥 Agent 集群的辅助键盘外设：把大量的想法快速变成现实，不必被慢速的键盘输入拖住。",
+      "tags": ["硬件原型", "Agent"],
+      "links": [
+        {"label": "desktop", "url": "https://github.com/AhakeyAI/desktop"},
+        {"label": "ahakey-studio", "url": "https://github.com/AhakeyAI/ahakey-studio"},
+        {"label": "GitHub", "url": "https://github.com/ZephyrKeXiner"}
+      ],
+      "attending": true
+    },
+    {
+      "no": 19,
+      "name": "EllyGL",
+      "title": "Broom-flight-3d",
+      "summary": "3D 飞行游戏，作品还在加急制作中。",
+      "tags": ["游戏", "在研"],
+      "links": [
+        {"label": "GitHub", "url": "https://github.com/EllyGL/broom-flight-3d"}
+      ],
+      "attending": true
+    },
+    {
+      "no": 20,
+      "name": "BillyWang-7",
+      "title": "川流地铁 · 城市轨道规划师 v1.9.6",
+      "summary": "与 AI 协作开发的城市地铁经营模拟游戏：在以成都为参考的城市和虚构山海城设计线网、建设车站、调度列车，观察客流、运营收支与街区发展；另做了 DeepSeek Harness 的「收工铃」插件。",
+      "tags": ["游戏", "在线 Demo", "开源"],
+      "links": [
+        {"label": "在线试玩", "url": "https://billywang-7.github.io/chuanliu-metro/"},
+        {"label": "源码", "url": "https://github.com/BillyWang-7/chuanliu-metro"},
+        {"label": "收工铃", "url": "https://github.com/BillyWang-7/dsh-turn-bell"}
+      ],
+      "attending": true
+    }
+  ]
+}

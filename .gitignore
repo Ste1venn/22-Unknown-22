@@ -1,0 +1,10 @@
+data/state.json
+.env
+.env.*
+*.log
+node_modules/
+.DS_Store
+.gemini-task/
+backups/
+*.tar.gz
+result.md
