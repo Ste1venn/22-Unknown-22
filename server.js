@@ -1,7 +1,7 @@
 /*
  * 22 Unknown 22 — 后端服务（零 npm 依赖）
  * - 静态资源托管（严格白名单，禁止访问 server.js / data/state.json）
- * - 投票计数、实时状态
+ * - 投票计数、实时状态（每台设备最多 3 票，投不同作品，可随时取消/改投）
  * - data/state.json 原子写（临时文件 + rename）+ 进程内串行队列
  */
 
@@ -22,6 +22,7 @@ const PORT = Number(process.env.PORT) || 8899;
 
 const VOTER_ID_RE = /^[A-Za-z0-9_-]{6,64}$/;
 const MAX_BODY_BYTES = 1024 * 64; // 64KB 足够所有请求
+const MAX_VOTES_PER_DEVICE = 3;
 
 // 读取静态作品基础数据
 function loadWorksData() {
@@ -48,10 +49,37 @@ function defaultState() {
 function normalizeState(parsed) {
   const base = defaultState();
   if (!parsed || typeof parsed !== "object") return base;
-  const votesByVoter =
+  const rawVotes =
     parsed.votesByVoter && typeof parsed.votesByVoter === "object" && !Array.isArray(parsed.votesByVoter)
       ? parsed.votesByVoter
       : {};
+  // 兼容旧格式 { work_no }；统一读成 { work_nos: [...] }（去重、只留已存在作品、最多 3 个）
+  const votesByVoter = {};
+  for (const [voterId, rec] of Object.entries(rawVotes)) {
+    if (!rec || typeof rec !== "object") continue;
+    const rawList = Array.isArray(rec.work_nos)
+      ? rec.work_nos
+      : rec.work_no !== undefined && rec.work_no !== null
+        ? [rec.work_no]
+        : [];
+    const seen = new Set();
+    const workNos = [];
+    for (const item of rawList) {
+      const no = Number(item);
+      if (worksByNo.has(no) && !seen.has(no)) {
+        seen.add(no);
+        workNos.push(no);
+        if (workNos.length >= MAX_VOTES_PER_DEVICE) break;
+      }
+    }
+    if (workNos.length === 0) continue;
+    workNos.sort((a, b) => a - b);
+    votesByVoter[voterId] = {
+      work_nos: workNos,
+      nickname: typeof rec.nickname === "string" ? rec.nickname : "",
+      ts: typeof rec.ts === "number" ? rec.ts : null
+    };
+  }
   const lottery =
     parsed.lottery && typeof parsed.lottery === "object"
       ? {
@@ -103,9 +131,12 @@ function computeWorksWithVotes(currentState) {
     counts.set(Number(w.no), 0);
   }
   for (const rec of Object.values(currentState.votesByVoter)) {
-    const no = Number(rec && rec.work_no);
-    if (counts.has(no)) {
-      counts.set(no, counts.get(no) + 1);
+    const nos = rec && Array.isArray(rec.work_nos) ? rec.work_nos : [];
+    for (const rawNo of nos) {
+      const no = Number(rawNo);
+      if (counts.has(no)) {
+        counts.set(no, counts.get(no) + 1);
+      }
     }
   }
   let totalVotes = 0;
@@ -125,6 +156,18 @@ function computeWorksWithVotes(currentState) {
     };
   });
   return { works, totalVotes };
+}
+
+function countVoters(currentState) {
+  return Object.values(currentState.votesByVoter).filter(
+    (rec) => rec && Array.isArray(rec.work_nos) && rec.work_nos.length > 0
+  ).length;
+}
+
+function voterWorkNos(currentState, voterId) {
+  const rec = voterId && currentState.votesByVoter[voterId] ? currentState.votesByVoter[voterId] : null;
+  if (!rec || !Array.isArray(rec.work_nos)) return [];
+  return rec.work_nos.map(Number).filter((no) => Number.isInteger(no)).sort((a, b) => a - b);
 }
 
 function publicLottery(lottery) {
@@ -297,14 +340,16 @@ async function handleApi(req, res, urlObj) {
   if (pathname === "/api/state" && method === "GET") {
     const voterId = urlObj.searchParams.get("voter_id") || "";
     const { works, totalVotes } = computeWorksWithVotes(state);
-    const voters = Object.keys(state.votesByVoter).length;
-    const rec = voterId && state.votesByVoter[voterId] ? state.votesByVoter[voterId] : null;
+    const voters = countVoters(state);
+    const yourVotes = voterWorkNos(state, voterId);
     sendJson(res, 200, {
       ok: true,
       works,
       totalVotes,
       voters,
-      your_vote: rec ? Number(rec.work_no) : null,
+      max_votes: MAX_VOTES_PER_DEVICE,
+      your_votes: yourVotes,
+      your_vote: yourVotes.length === 1 ? yourVotes[0] : null,
       lottery: publicLottery(state.lottery)
     });
     return;
@@ -345,35 +390,51 @@ async function handleApi(req, res, urlObj) {
       return;
     }
 
+    // 语义 = 切换：已投该作品则取消；未投且未满 3 票则加一票；满 3 票返回 409 code=full
     const result = await withStateLock(() => {
       const existing = state.votesByVoter[voterId];
+      const current = existing && Array.isArray(existing.work_nos) ? existing.work_nos.slice() : [];
       const nicknameToSave = rawNickname || (existing ? existing.nickname || "" : "");
-      const isSameWork = existing && Number(existing.work_no) === workNo;
       const now = Date.now();
 
-      if (isSameWork) {
-        if (rawNickname && rawNickname !== (existing.nickname || "")) {
-          state.votesByVoter[voterId] = {
-            work_no: workNo,
-            nickname: nicknameToSave,
-            ts: existing.ts || now
-          };
-          writeStateAtomic(state);
+      if (current.includes(workNo)) {
+        const next = current.filter((no) => no !== workNo).sort((a, b) => a - b);
+        if (next.length === 0) {
+          delete state.votesByVoter[voterId];
+        } else {
+          state.votesByVoter[voterId] = { work_nos: next, nickname: nicknameToSave, ts: now };
         }
-      } else {
-        state.votesByVoter[voterId] = {
-          work_no: workNo,
-          nickname: nicknameToSave,
-          ts: now
-        };
         writeStateAtomic(state);
+        const { works, totalVotes } = computeWorksWithVotes(state);
+        return {
+          status: 200,
+          payload: { ok: true, your_votes: next, works, totalVotes, voters: countVoters(state) }
+        };
       }
 
+      if (current.length >= MAX_VOTES_PER_DEVICE) {
+        return {
+          status: 409,
+          payload: {
+            ok: false,
+            error: "已投满 3 票，先取消一票再投",
+            code: "full",
+            your_votes: current.slice().sort((a, b) => a - b)
+          }
+        };
+      }
+
+      const next = current.concat(workNo).sort((a, b) => a - b);
+      state.votesByVoter[voterId] = { work_nos: next, nickname: nicknameToSave, ts: now };
+      writeStateAtomic(state);
       const { works, totalVotes } = computeWorksWithVotes(state);
-      return { ok: true, your_vote: workNo, works, totalVotes };
+      return {
+        status: 200,
+        payload: { ok: true, your_votes: next, works, totalVotes, voters: countVoters(state) }
+      };
     });
 
-    sendJson(res, 200, result);
+    sendJson(res, result.status, result.payload);
     return;
   }
 

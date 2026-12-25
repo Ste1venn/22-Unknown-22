@@ -8,6 +8,8 @@
 
   const VOTER_ID_KEY = "22u22_voter_id";
   const POLL_MS = 4000;
+  const MAX_VOTES = 3;
+  const FULL_VOTES_MSG = "已投满 3 票，先取消一票再投";
 
   // 每件作品：一句据实的「能玩什么」 + 真实入口（取自服务端 links；不新增链接）
   const WORK_PRESENTATION = {
@@ -198,7 +200,7 @@
   let worksState = [];
   let totalVotes = 0;
   let totalVoters = 0;
-  let yourVote = null;
+  let yourVotes = [];
   let isVoting = false;
   let hasLoadedWorks = false;
   let hasBuiltWorks = false;
@@ -210,6 +212,7 @@
   const totalVotesEl = document.getElementById("total-votes");
   const totalVotersEl = document.getElementById("total-voters");
   const topbarVotesBadgeEl = document.getElementById("topbar-votes-badge");
+  const yourVotesCountEl = document.getElementById("your-votes-count");
 
   const worksGridEl = document.getElementById("works-grid");
   const absentGridEl = document.getElementById("absent-grid");
@@ -242,7 +245,23 @@
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => {
       toastEl.classList.remove("is-show");
-    }, 2600);
+    }, 2500);
+  }
+
+  function isWorkVoted(workNo) {
+    return yourVotes.includes(Number(workNo));
+  }
+
+  function voteButtonLabel(isVoted) {
+    return isVoted ? "已投 ✓ · 再点取消" : "投这一票";
+  }
+
+  function renderYourVotesCount() {
+    if (!yourVotesCountEl) return;
+    const count = yourVotes.length;
+    const isFull = count >= MAX_VOTES;
+    yourVotesCountEl.textContent = isFull ? "你已投 3/3 · 可取消改投" : `你已投 ${count}/${MAX_VOTES} 票`;
+    yourVotesCountEl.classList.toggle("is-full", isFull);
   }
 
   function getStoredVoterId() {
@@ -333,7 +352,7 @@
 
   function buildWorkRow(work, isAbsent, displayNo) {
     const pres = presentationFor(work);
-    const isVoted = !isAbsent && yourVote !== null && Number(yourVote) === Number(work.no);
+    const isVoted = !isAbsent && isWorkVoted(work.no);
     const isExpanded = expandedSet.has(work.no);
     const primary = isAbsent ? null : getPrimaryLink(work, pres);
     const links = Array.isArray(work.links) ? work.links : [];
@@ -371,7 +390,7 @@
 
     const voteHtml = isAbsent
       ? ""
-      : `<button type="button" class="vote-btn${isVoted ? " is-voted" : ""}" data-vote-btn="${work.no}" aria-pressed="${isVoted ? "true" : "false"}">${isVoted ? "已投 ✓" : yourVote !== null ? "改投此作品" : "投这一票"}</button>`;
+      : `<button type="button" class="vote-btn${isVoted ? " is-voted" : ""}" data-vote-btn="${work.no}" aria-pressed="${isVoted ? "true" : "false"}">${voteButtonLabel(isVoted)}</button>`;
 
     row.innerHTML = `
       <div class="work-index">
@@ -436,11 +455,11 @@
 
       const rowEl = worksGridEl.querySelector(`[data-work-no="${w.no}"]`);
       const btnEl = worksGridEl.querySelector(`[data-vote-btn="${w.no}"]`);
-      const isVoted = yourVote !== null && Number(yourVote) === Number(w.no);
+      const isVoted = isWorkVoted(w.no);
       if (rowEl) rowEl.classList.toggle("is-voted", isVoted);
       if (btnEl) {
         btnEl.classList.toggle("is-voted", isVoted);
-        btnEl.textContent = isVoted ? "已投 ✓" : yourVote !== null ? "改投此作品" : "投这一票";
+        btnEl.textContent = voteButtonLabel(isVoted);
         btnEl.setAttribute("aria-pressed", isVoted ? "true" : "false");
         btnEl.disabled = isVoting;
       }
@@ -472,7 +491,12 @@
 
   async function handleVote(workNo, workTitle) {
     if (isVoting) return;
-    const previousVote = yourVote;
+    const targetNo = Number(workNo);
+    const alreadyVoted = yourVotes.includes(targetNo);
+    if (!alreadyVoted && yourVotes.length >= MAX_VOTES) {
+      showToast(FULL_VOTES_MSG, "error");
+      return;
+    }
     const voterId = ensureVoterId();
     isVoting = true;
     patchVoteUI();
@@ -487,16 +511,28 @@
         })
       });
       const data = await resp.json();
+      if (resp.status === 409 || (data && data.code === "full")) {
+        if (Array.isArray(data.your_votes)) yourVotes = data.your_votes.map(Number);
+        renderYourVotesCount();
+        showToast((data && data.error) || FULL_VOTES_MSG, "error");
+        return;
+      }
       if (!resp.ok || !data.ok) {
-        showToast(data.error || "投票失败，请稍后重试", "error");
+        showToast((data && data.error) || "投票失败，请稍后重试", "error");
         return;
       }
       if (Array.isArray(data.works)) worksState = data.works;
       totalVotes = Number(data.totalVotes) || 0;
-      yourVote = Number(data.your_vote);
+      if (data.voters !== undefined) totalVoters = Number(data.voters) || 0;
+      if (Array.isArray(data.your_votes)) yourVotes = data.your_votes.map(Number);
       renderLeaderboard();
-      const changedVote = previousVote !== null && previousVote !== undefined && Number(previousVote) !== Number(workNo);
-      showToast(`${changedVote ? "已改投给" : "已投给"}「${workTitle}」`, "success");
+      renderYourVotesCount();
+      patchVoteUI();
+      if (alreadyVoted) {
+        showToast(`已取消对「${workTitle}」的投票`, "success");
+      } else {
+        showToast(`已投给「${workTitle}」（${yourVotes.length}/${MAX_VOTES}）`, "success");
+      }
       fetchState();
     } catch (_e) {
       showToast("网络异常，暂时无法投票", "error");
@@ -517,9 +553,12 @@
       if (Array.isArray(data.works)) worksState = data.works;
       totalVotes = Number(data.totalVotes) || 0;
       totalVoters = Number(data.voters) || 0;
-      yourVote = data.your_vote !== null && data.your_vote !== undefined ? Number(data.your_vote) : null;
+      yourVotes = Array.isArray(data.your_votes)
+        ? data.your_votes.map(Number).filter((n) => Number.isInteger(n))
+        : [];
       hasLoadedWorks = true;
       renderLeaderboard();
+      renderYourVotesCount();
       renderWorks(!hasBuiltWorks);
     } catch (_e) {
       if (!hasLoadedWorks) {
