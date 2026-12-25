@@ -1617,6 +1617,8 @@ textarea:focus-visible {
 
 .work-images {
   display: flex;
+  flex-wrap: nowrap;
+  align-items: flex-start;
   gap: 8px;
   margin: 10px 0 0;
   max-width: 100%;
@@ -1934,16 +1936,25 @@ textarea:focus-visible {
     font-size: 14.5px;
   }
 
+  /* 桌面端：永远单行不换行；按卡片宽度等比缩到全部放下（间距 8px，整行不超卡片内容宽） */
   .work-images {
-    display: grid;
-    grid-template-columns: repeat(3, max-content);
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: flex-start;
     gap: 8px;
     margin-top: 12px;
-    overflow-x: visible;
+    overflow-x: hidden;
+  }
+
+  .work-image-link {
+    flex: 0 1 auto;
+    min-width: 0;
   }
 
   .work-image {
     height: 96px;
+    width: auto;
+    max-width: 100%;
   }
 
   .work-actions {
