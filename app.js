@@ -62,6 +62,46 @@
       play: "AhaKey：语音指挥 AI 编程与 Agent 集群的开放硬件键盘。",
       primaryLabel: "AhaKey GitHub",
       action: "AhaKey GitHub"
+    },
+    15: {
+      play: "帮人理清多道备菜思路的厨房智能体：智能菜谱、食材管理、语音答疑。",
+      primaryLabel: "Cookmon",
+      action: "打开 Cookmon"
+    },
+    21: {
+      play: "打开网页就玩的节奏音游，跟着《Shelter》的节拍点击转向。",
+      primaryLabel: "在线体验",
+      action: "在线体验"
+    },
+    22: {
+      play: "把目标设计成关卡、把资源设计成卡牌的人生管理 App。",
+      primaryLabel: "在线体验",
+      action: "在线体验"
+    },
+    23: {
+      play: "骑车穿过校园，推门进教室、翻开立体书的三维校园漫游。",
+      primaryLabel: "作品链接",
+      action: "打开作品"
+    },
+    24: {
+      play: "把三维校园做成开放世界游戏：找伞、追单车，支持最多 6 人联机。",
+      primaryLabel: "作品链接",
+      action: "打开作品"
+    },
+    25: {
+      play: "按预算、距离和当餐口味，从两校区 779 道菜里推荐一餐。",
+      primaryLabel: "作品链接",
+      action: "打开作品"
+    },
+    26: {
+      play: "把公众号里的赛事通知汇到一处，筛选、看原文、收藏与组队。",
+      primaryLabel: "作品链接",
+      action: "打开作品"
+    },
+    27: {
+      play: "为视障与听障玩家设计的双人分屏解谜，一人看图案、一人听声音。",
+      primaryLabel: "中文试玩",
+      action: "中文试玩"
     }
   };
 
