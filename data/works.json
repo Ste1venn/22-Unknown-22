@@ -286,7 +286,11 @@
       "images": [
         {"src": "/works/cookmon-1.webp", "alt": "锅边小怪 CookMon 演示"},
         {"src": "/works/cookmon-2.webp", "alt": "锅边小怪 CookMon 演示"},
-        {"src": "/works/cookmon-3.webp", "alt": "锅边小怪 CookMon 演示"}
+        {"src": "/works/cookmon-3.webp", "alt": "锅边小怪 CookMon 演示"},
+        {"src": "/works/cookmon-4.webp", "alt": "CookMon 界面：选菜与语音陪做 A01–A04"},
+        {"src": "/works/cookmon-5.webp", "alt": "CookMon 界面：备菜与多菜烹饪 A05–A08"},
+        {"src": "/works/cookmon-6.webp", "alt": "CookMon 界面：出锅、领养与复做 B01–B04"},
+        {"src": "/works/cookmon-7.webp", "alt": "锅边小怪乐队"}
       ]
     },
     {
