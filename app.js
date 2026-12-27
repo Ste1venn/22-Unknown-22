@@ -102,6 +102,11 @@
       play: "分析密码子翻译偏好与效率的开源流程，解释基因到蛋白质的翻译过程。",
       primaryLabel: "GitHub",
       action: "看源码 GitHub"
+    },
+    28: {
+      play: "三个 App（看病吃药 / 心理学 / 记梦）加一块显示心率的胸牌，还串起导盲设备与控梯系统。",
+      primaryLabel: "总入口",
+      action: "打开总入口"
     }
   };
 
