@@ -87,18 +87,6 @@
       ]
     },
     {
-      "no": 22,
-      "name": "WSWZhh",
-      "title": "人生大管家 — 把人生过成关卡的游戏化 App",
-      "summary": "让人生过得明明白白、像游戏一样有趣：把目标设计成关卡，把手头资源（时间、精力、技能、人脉）设计成卡牌——手上的卡决定这关能不能打，关卡里要用的牌是「投入」，通关后拿到更高级的「产出」解锁新关卡。关卡由自己定义：从健康、工作、娱乐、爱四个维度设定目标，并提示追求它的真实动机；弄明白 who / what / how 后把事拆进每天的日程，每项日程点开有行动指南，做完还能复盘改进。",
-      "tags": ["在线 Demo", "AI App", "游戏化"],
-      "links": [
-        {"label": "在线体验", "url": "https://4mjtcs4jf8raz.doubao.link/app/app_17mj8qknm4d"},
-        {"label": "GitHub", "url": "https://github.com/WSWZhh"}
-      ],
-      "attending": true
-    },
-    {
       "no": 23,
       "name": "xiaoxiaowilliamwang",
       "title": "校园五件 — 漫游交大、交大 GTA、交我吃、交我赛、光与回声",
@@ -232,6 +220,35 @@
       "attending": true
     },
     {
+      "no": 6,
+      "name": "yyxfrank",
+      "title": "FocusCards（亿卡通）— 把闪卡和错题本合在一起",
+      "summary": "面向个人学习者的知识管理与学习复盘工具，把 Flashcards 和 MistakeBook 合在一起：用间隔重复巩固知识，也能记录错题、原始思路和正确解法，追踪自己学习中出现的问题。错题本不只是错题集合——引入 Pattern（错误模式），让不同题目里反复出现的相似错误建立联系，可以按学科复习错题，也可以围绕某一种思维漏洞做专项训练。未来希望借助 AI 分析错题背后的共性原因，帮学习者发现还没意识到的知识盲区和思维习惯，同时保留对分析结果的判断与控制。",
+      "tags": ["在线 Demo", "开源代码", "闪卡", "错题本"],
+      "links": [
+        {"label": "在线体验", "url": "https://focus-card.vercel.app/"},
+        {"label": "开源代码", "url": "https://github.com/yyxfrank/FocusCard"},
+        {"label": "作者主页", "url": "https://github.com/yyxfrank"}
+      ],
+      "attending": true,
+      "images": [
+        {"src": "/works/fc-1.webp", "alt": "FocusCards 首页"},
+        {"src": "/works/fc-2.webp", "alt": "分屏编辑器：左侧 Markdown / LaTeX，右侧实时渲染"}
+      ]
+    },
+    {
+      "no": 22,
+      "name": "WSWZhh",
+      "title": "人生大管家 — 把人生过成关卡的游戏化 App",
+      "summary": "让人生过得明明白白、像游戏一样有趣：把目标设计成关卡，把手头资源（时间、精力、技能、人脉）设计成卡牌——手上的卡决定这关能不能打，关卡里要用的牌是「投入」，通关后拿到更高级的「产出」解锁新关卡。关卡由自己定义：从健康、工作、娱乐、爱四个维度设定目标，并提示追求它的真实动机；弄明白 who / what / how 后把事拆进每天的日程，每项日程点开有行动指南，做完还能复盘改进。",
+      "tags": ["在线 Demo", "AI App", "游戏化"],
+      "links": [
+        {"label": "在线体验", "url": "https://4mjtcs4jf8raz.doubao.link/app/app_17mj8qknm4d"},
+        {"label": "GitHub", "url": "https://github.com/WSWZhh"}
+      ],
+      "attending": true
+    },
+    {
       "no": 1,
       "name": "zeyumike",
       "title": "DexFLEX — 机器人灵巧手通用控制器",
@@ -268,23 +285,6 @@
         {"label": "博客", "url": "https://jesblog.uzens.cc.cd/"}
       ],
       "attending": false
-    },
-    {
-      "no": 6,
-      "name": "yyxfrank",
-      "title": "FocusCards（亿卡通）— 把闪卡和错题本合在一起",
-      "summary": "面向个人学习者的知识管理与学习复盘工具，把 Flashcards 和 MistakeBook 合在一起：用间隔重复巩固知识，也能记录错题、原始思路和正确解法，追踪自己学习中出现的问题。错题本不只是错题集合——引入 Pattern（错误模式），让不同题目里反复出现的相似错误建立联系，可以按学科复习错题，也可以围绕某一种思维漏洞做专项训练。未来希望借助 AI 分析错题背后的共性原因，帮学习者发现还没意识到的知识盲区和思维习惯，同时保留对分析结果的判断与控制。",
-      "tags": ["在线 Demo", "开源代码", "闪卡", "错题本"],
-      "links": [
-        {"label": "在线体验", "url": "https://focus-card.vercel.app/"},
-        {"label": "开源代码", "url": "https://github.com/yyxfrank/FocusCard"},
-        {"label": "作者主页", "url": "https://github.com/yyxfrank"}
-      ],
-      "attending": true,
-      "images": [
-        {"src": "/works/fc-1.webp", "alt": "FocusCards 首页"},
-        {"src": "/works/fc-2.webp", "alt": "分屏编辑器：左侧 Markdown / LaTeX，右侧实时渲染"}
-      ]
     },
     {
       "no": 7,
