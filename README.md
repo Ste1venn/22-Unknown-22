@@ -1,6 +1,6 @@
 # 22 Unknown 22 · 现场作品与投票页（SP1）
 
-24 件作品展示 + 现场投票页（每台设备最多 3 票，投不同作品，可随时取消改投）。
+27 件作品展示 + 现场投票页（每台设备最多 3 票，投不同作品，可随时取消改投）。
 
 - 线上地址：<https://22u22.n1.school/>
 - 技术栈：零依赖 Node ≥ 18 + 原生 JS/CSS；黑白灰设计系统，无外部资源。
@@ -23,7 +23,7 @@ PORT=8899 node server.js
 | `app.js` | 前端逻辑：渲染作品与榜单、投票/取消/改投（每台设备 3 票）、详情展开。 |
 | `server.js` | 零依赖 Node 服务：静态白名单、`/api/state`、`/api/vote`、状态文件原子写。 |
 | `sp1-logo.png` | 顶栏 SP1 字标（透明底 PNG）。 |
-| `data/works.json` | 活动信息与 24 条作品数据（唯一内容数据源）。 |
+| `data/works.json` | 活动信息与 27 条作品数据（唯一内容数据源）。 |
 | `works/` | 作品截图等图片资源，通过 `/works/<文件名>` 引用。 |
 | `scripts/check_privacy.py` | 隐私与结构自检脚本（CI 与本地共用）。 |
 | `.github/workflows/privacy-check.yml` | CI：PR 与 main 推送时跑隐私检查与 JS 语法检查。 |
@@ -51,7 +51,7 @@ PORT=8899 node server.js
 
 展示顺序与投票：
 
-- 页面按 `works` 数组顺序展示，卡片左侧展示序号按位置自动重排（01–24）。
+- 页面按 `works` 数组顺序展示，卡片左侧展示序号按位置自动重排（01–27）。
 - 投票接口：`GET /api/state?voter_id=<id>` 读取实时状态，返回 `works`、`totalVotes`、`voters`、`max_votes: 3`、`your_votes`（本设备已投的 work no 升序数组；兼容字段 `your_vote` 仅在恰好 1 票时给出该 no，否则为 `null`）。
 - `POST /api/vote` 提交 `{ "work_no": <no>, "voter_id": "..." }`，语义是**切换**：该作品已在本设备票里则取消这一票；未投且当前票数小于 3 则加一票；未投且已满 3 票时返回 HTTP 409 `{ "ok": false, "code": "full", "error": "已投满 3 票，先取消一票再投", "your_votes": [...] }`。成功返回 `{ "ok": true, "your_votes": [...], "works": [...], "totalVotes": <n>, "voters": <n> }`。
 - `voter_id` 存在浏览器 localStorage；每台设备最多 3 票、必须投不同作品，投完后可随时取消任意一票再投别的；刷新后由 `your_votes` 恢复本设备已投的卡片状态。

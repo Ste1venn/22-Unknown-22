@@ -87,6 +87,21 @@
       play: "住进 QQ、飞书里的主动型 Agent，一句话就带着上下文调用 Codex / Claude Code 干活。",
       primaryLabel: "项目官网",
       action: "打开项目官网"
+    },
+    25: {
+      play: "现场量房 App：手机画户型、记尺寸，一键导出分层 CAD。",
+      primaryLabel: "官网",
+      action: "打开官网"
+    },
+    26: {
+      play: "像素风网页游戏：扮演阿晴在油麻地街巷取菠萝包、跟街坊聊天拍照。",
+      primaryLabel: "在线体验",
+      action: "在线体验"
+    },
+    27: {
+      play: "分析密码子翻译偏好与效率的开源流程，解释基因到蛋白质的翻译过程。",
+      primaryLabel: "GitHub",
+      action: "看源码 GitHub"
     }
   };
 

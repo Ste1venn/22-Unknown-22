@@ -75,7 +75,8 @@
       "tags": ["在线 Demo", "游戏", "音乐"],
       "links": [
         {"label": "在线体验", "url": "https://ycdjry.com/shelter"},
-        {"label": "作者 X", "url": "https://x.com/ycdjry"}
+        {"label": "作者 X", "url": "https://x.com/ycdjry"},
+        {"label": "开发 Skill", "url": "https://github.com/ycdjry/shelter"}
       ],
       "attending": true,
       "images": [
@@ -142,6 +143,53 @@
         {"src": "/works/shiritaibot-1.webp", "alt": "ShiritaiBot 官网"},
         {"src": "/works/shiritaibot-2.webp", "alt": "Proactive Agent"},
         {"src": "/works/shiritaibot-3.webp", "alt": "Proactive 工作流"}
+      ]
+    },
+    {
+      "no": 25,
+      "name": "wbox2005",
+      "title": "LineBoard 量房板 — 现场画线录数，一键出分层 CAD",
+      "summary": "独立开发的现场量房 App：在手机上直接绘制户型、记录实测尺寸，自动推算查冲突，毫米级校直后导出 AutoCAD 标准分层 DXF。本地离线运行，Android 版已可下载，iOS 版筹备上架中。",
+      "tags": ["Android App", "CAD", "效率工具"],
+      "links": [
+        {"label": "官网", "url": "https://lineboard.cn/"},
+        {"label": "Android 下载", "url": "https://lineboard.cn/downloads/lineboard-android.apk"}
+      ],
+      "attending": true,
+      "images": [
+        {"src": "/works/lineboard-1.webp", "alt": "LineBoard 官网"},
+        {"src": "/works/lineboard-2.webp", "alt": "LineBoard 功能"}
+      ]
+    },
+    {
+      "no": 26,
+      "name": "bobshenruililin",
+      "title": "Pixel Hong Kong — 在香港生活的日常网页游戏",
+      "summary": "像素风网页游戏：你扮演阿晴，从去辉叔店里取两个菠萝包开始，穿过油麻地的街巷，跟街坊聊天、拍照，解开外婆留下的早餐谜题。",
+      "tags": ["在线 Demo", "游戏", "像素"],
+      "links": [
+        {"label": "在线体验", "url": "https://bobshenruililin.github.io/Pixel-Hong-Kong/"},
+        {"label": "GitHub", "url": "https://github.com/bobshenruililin"}
+      ],
+      "attending": true,
+      "images": [
+        {"src": "/works/pixelhk-1.webp", "alt": "Pixel Hong Kong 首页"},
+        {"src": "/works/pixelhk-2.webp", "alt": "油麻地街巷"}
+      ]
+    },
+    {
+      "no": 27,
+      "name": "GY-Zhang2023",
+      "title": "simple-ribo — 密码子翻译效率分析流程",
+      "summary": "生物信息学开源代码库：用于分析遗传密码子的翻译偏好性与效率，解释基因到蛋白质的具体翻译过程，提供从 Ribo-seq 数据到翻译效率分析的完整流程与文档。",
+      "tags": ["开源代码", "生物信息"],
+      "links": [
+        {"label": "GitHub", "url": "https://github.com/GY-Zhang2023/simple-ribo"}
+      ],
+      "attending": true,
+      "images": [
+        {"src": "/works/ribo-1.webp", "alt": "simple-ribo 仓库"},
+        {"src": "/works/ribo-2.webp", "alt": "simple-ribo 说明"}
       ]
     },
     {
