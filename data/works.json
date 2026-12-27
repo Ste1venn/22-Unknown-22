@@ -272,13 +272,19 @@
     {
       "no": 6,
       "name": "yyxfrank",
-      "title": "FocusCard — STEM 闪卡与知识复盘系统",
-      "summary": "面向计算机、数学等 STEM 学科的跨平台学习工具，Web + Mobile 双端：分屏编辑器左侧写 Markdown/LaTeX、右侧实时渲染，支持 KaTeX、卡组管理与长期复习追踪。",
-      "tags": ["在线 Demo", "开源代码"],
+      "title": "FocusCards（亿卡通）— 把闪卡和错题本合在一起",
+      "summary": "面向个人学习者的知识管理与学习复盘工具，把 Flashcards 和 MistakeBook 合在一起：用间隔重复巩固知识，也能记录错题、原始思路和正确解法，追踪自己学习中出现的问题。错题本不只是错题集合——引入 Pattern（错误模式），让不同题目里反复出现的相似错误建立联系，可以按学科复习错题，也可以围绕某一种思维漏洞做专项训练。未来希望借助 AI 分析错题背后的共性原因，帮学习者发现还没意识到的知识盲区和思维习惯，同时保留对分析结果的判断与控制。",
+      "tags": ["在线 Demo", "开源代码", "闪卡", "错题本"],
       "links": [
-        {"label": "GitHub", "url": "https://github.com/yyxfrank"}
+        {"label": "在线体验", "url": "https://focus-card.vercel.app/"},
+        {"label": "开源代码", "url": "https://github.com/yyxfrank/FocusCard"},
+        {"label": "作者主页", "url": "https://github.com/yyxfrank"}
       ],
-      "attending": true
+      "attending": true,
+      "images": [
+        {"src": "/works/fc-1.webp", "alt": "FocusCards 首页"},
+        {"src": "/works/fc-2.webp", "alt": "分屏编辑器：左侧 Markdown / LaTeX，右侧实时渲染"}
+      ]
     },
     {
       "no": 7,

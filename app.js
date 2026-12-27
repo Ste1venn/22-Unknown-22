@@ -39,9 +39,9 @@
       action: ""
     },
     6: {
-      play: "在分屏编辑器写 Markdown/LaTeX，右侧实时渲染，配合闪卡复习。",
-      primaryLabel: "GitHub",
-      action: "看源码 GitHub"
+      play: "把闪卡和错题本合在一起：间隔重复巩固知识，再用 Pattern 把反复出现的错误连起来。",
+      primaryLabel: "在线体验",
+      action: "在线体验"
     },
     7: {
       play: "一个带可视化效果的网页音乐播放器；当前链接为作者个人主页。",
