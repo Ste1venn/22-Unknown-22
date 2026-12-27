@@ -294,6 +294,21 @@
       ]
     },
     {
+      "no": 30,
+      "name": "屠苏",
+      "title": "Scritto 言录 — 边录边整理的 AI 录音 App",
+      "summary": "为 Apple 生态做的录音 App，已在 App Store 环大陆区上架：大量接入 Apple 原生生态，录音时有实时 AI 辅助——自动区分说话人、双语转写与翻译、自动生成 Highlights 与 Next steps，还能打时间戳标记、写笔记、插入图片，也可导入音频文件。",
+      "tags": ["App Store", "macOS", "AI 应用", "录音"],
+      "links": [
+        {"label": "App Store", "url": "https://apps.apple.com/us/app/scritto-%E8%A8%80%E5%BD%95/id6787353058"}
+      ],
+      "attending": true,
+      "images": [
+        {"src": "/works/scritto-1.webp", "alt": "Scritto 言录：自动摘要与双语转写"},
+        {"src": "/works/scritto-2.webp", "alt": "Scritto 言录：录音列表、笔记与路线草图"}
+      ]
+    },
+    {
       "no": 22,
       "name": "WSWZhh",
       "title": "人生大管家 — 把人生过成关卡的游戏化 App",

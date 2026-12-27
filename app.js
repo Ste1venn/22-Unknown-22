@@ -117,6 +117,11 @@
       play: "按位置和天气生成今日钓鱼策略，24 小时趋势看风看气压，还能把渔获养进电子鱼缸。",
       primaryLabel: "下载 App",
       action: "下载 App"
+    },
+    30: {
+      play: "在 App Store 环大陆上架的录音 App：实时 AI 转写与双语翻译、说话人分离、自动摘要与笔记。",
+      primaryLabel: "App Store",
+      action: "App Store"
     }
   };
 
