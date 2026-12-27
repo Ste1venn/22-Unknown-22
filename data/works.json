@@ -97,79 +97,29 @@
     {
       "no": 23,
       "name": "xiaoxiaowilliamwang",
-      "title": "漫游交大 — 可以骑车、进楼的三维校园",
-      "summary": "从思源门骑车到东中院，推开教室的门，翻开茶几上的立体书——已经开放 9 处室内空间的三维校园漫游，Python / JavaScript / WebGL 2 实现。下一步想进一步还原建筑和室内细节，未来与校方合作制作校园宣传片和新生导览。",
-      "tags": ["在线 Demo", "开源代码", "三维"],
+      "title": "校园五件 — 漫游交大、交大 GTA、交我吃、交我赛、光与回声",
+      "summary": "同一个人的五件校园作品。① 漫游交大：从思源门骑车到东中院，推开教室的门、翻开茶几上的立体书，已开放 9 处室内空间的三维校园漫游；② 交大 GTA：把同一套三维校园做成开放世界游戏，加入找回雨伞、追回单车、自习室占座等虚构任务，支持最多 6 人联机对战；③ 交我吃：AI 校园选餐助手，按预算、距离和当餐口味从两校区 779 道菜里推荐一餐，选好菜调好份量可一键记餐；④ 交我赛：汇总指定公众号的赛事通知并核验报名时间，可筛选、看原文、收藏和组队；⑤ 光与回声 Light & Echo：为视障与听障玩家设计的双人分屏解谜，一人看图案、一人听声音，穿过迷雾重新点亮灯塔，支持语音引导、语音转文字、自动寻路，开放序章「阁楼电台」与第一章「雾中的吊桥」，中英文界面。",
+      "tags": ["在线 Demo", "开源代码", "三维", "游戏", "AI 应用", "无障碍"],
       "links": [
-        {"label": "作品链接", "url": "https://xiaoxiaowilliamwang.github.io/SJTU-Minhang/"},
-        {"label": "视频演示", "url": "https://www.bilibili.com/video/BV1fDSazwEVf/"},
-        {"label": "开源代码", "url": "https://github.com/xiaoxiaowilliamwang/SJTU-Minhang"}
+        {"label": "个人主页", "url": "https://xiaoxiaowilliamwang.github.io/#ch-projects"},
+        {"label": "① 漫游交大", "url": "https://xiaoxiaowilliamwang.github.io/SJTU-Minhang/"},
+        {"label": "② 交大 GTA", "url": "https://xiaoxiaowilliamwang.github.io/SJTU-GTA/"},
+        {"label": "③ 交我吃", "url": "https://fbtieat.pages.dev/"},
+        {"label": "④ 交我赛", "url": "https://jiaowosai.pages.dev/"},
+        {"label": "⑤ 光与回声（中文）", "url": "https://light-and-echo-fogbridge.expert-raven-9464.chatgpt.site/?lang=zh"},
+        {"label": "⑤ Play in English", "url": "https://light-and-echo-fogbridge.expert-raven-9464.chatgpt.site/?lang=en"},
+        {"label": "视频 ① 漫游交大", "url": "https://www.bilibili.com/video/BV1fDSazwEVf/"},
+        {"label": "视频 ② 交大 GTA", "url": "https://www.bilibili.com/video/BV1XcSYzsEDM/"},
+        {"label": "视频 ③ 交我吃", "url": "https://www.bilibili.com/video/BV1HEja6MEjd/"},
+        {"label": "开源代码", "url": "https://github.com/xiaoxiaowilliamwang"}
       ],
       "attending": true,
       "images": [
-        {"src": "/works/wzy-1.webp", "alt": "漫游交大：三维校园漫游"}
-      ]
-    },
-    {
-      "no": 24,
-      "name": "xiaoxiaowilliamwang",
-      "title": "交大 GTA — 把三维校园做成开放世界游戏",
-      "summary": "把《漫游交大》的三维校园做成开放世界游戏：加入找回雨伞、追回单车、处理自习室占座等虚构任务，也支持最多 6 人联机对战；会根据水源社区和朋友的试玩反馈继续改进任务与互动。",
-      "tags": ["在线 Demo", "开源代码", "游戏"],
-      "links": [
-        {"label": "作品链接", "url": "https://xiaoxiaowilliamwang.github.io/SJTU-GTA/"},
-        {"label": "视频演示", "url": "https://www.bilibili.com/video/BV1XcSYzsEDM/"},
-        {"label": "开源代码", "url": "https://github.com/xiaoxiaowilliamwang/SJTU-GTA"}
-      ],
-      "attending": true,
-      "images": [
-        {"src": "/works/wzy-2.webp", "alt": "交大 GTA：开放世界校园游戏"}
-      ]
-    },
-    {
-      "no": 25,
-      "name": "xiaoxiaowilliamwang",
-      "title": "交我吃 — AI 校园选餐助手",
-      "summary": "校园选餐助手：结合预算、距离和当餐口味，从闵行、浦东两校区的 779 道菜里推荐一餐。我独立开发了初版「今日饭运」，在校园版里负责推荐算法，区分长期口味与当餐需求；选好菜、调好份量就能一键记餐。希望更多同学试用并帮忙更新窗口和价格，未来与校方一起维护菜单。",
-      "tags": ["在线 Demo", "开源代码", "AI 应用"],
-      "links": [
-        {"label": "作品链接", "url": "https://fbtieat.pages.dev/"},
-        {"label": "视频演示", "url": "https://www.bilibili.com/video/BV1HEja6MEjd/"},
-        {"label": "开源代码", "url": "https://github.com/xiaoxiaowilliamwang/JiaoWoChi"}
-      ],
-      "attending": true,
-      "images": [
-        {"src": "/works/wzy-3.webp", "alt": "交我吃：AI 校园选餐助手"}
-      ]
-    },
-    {
-      "no": 26,
-      "name": "xiaoxiaowilliamwang",
-      "title": "交我赛 — 校园赛事与组队",
-      "summary": "汇总指定公众号的近期赛事通知，提取并核验报名时间等关键信息；访客可按关键词和状态筛选比赛、查看主办方原文，登录后能收藏赛事、导出日历和发起组队。提醒与招募功能仍在完善，后续会结合数据采集与 AI 接口成本评估商业化方案。",
-      "tags": ["在线 Demo", "开源代码", "校园工具"],
-      "links": [
-        {"label": "作品链接", "url": "https://jiaowosai.pages.dev/"},
-        {"label": "开源代码", "url": "https://github.com/xiaoxiaowilliamwang/JiaoWoSai"}
-      ],
-      "attending": true,
-      "images": [
-        {"src": "/works/wzy-4.webp", "alt": "交我赛：校园赛事与组队"}
-      ]
-    },
-    {
-      "no": 27,
-      "name": "xiaoxiaowilliamwang",
-      "title": "光与回声 Light & Echo — 无障碍双人解谜",
-      "summary": "「你看见我的世界，我听见你的声音。」专为视障与听障玩家设计的双人合作冒险解谜：毛线精灵「光」看得见却听不见，「回声」听得见却看不见，两位玩家第三人称分屏探索手工童话世界，交换线索穿过迷雾、重新点亮灯塔。支持语音引导、语音转文字、自动寻路和快捷交流，可随机匹配、好友组队与单人练习，中英文界面。目前开放序章「阁楼电台」和第一章「雾中的吊桥」。",
-      "tags": ["在线 Demo", "无障碍", "游戏"],
-      "links": [
-        {"label": "中文试玩", "url": "https://light-and-echo-fogbridge.expert-raven-9464.chatgpt.site/?lang=zh"},
-        {"label": "Play in English", "url": "https://light-and-echo-fogbridge.expert-raven-9464.chatgpt.site/?lang=en"}
-      ],
-      "attending": true,
-      "images": [
-        {"src": "/works/wzy-5.webp", "alt": "光与回声：双人分屏解谜"}
+        {"src": "/works/wzy-1.webp", "alt": "漫游交大"},
+        {"src": "/works/wzy-2.webp", "alt": "交大 GTA"},
+        {"src": "/works/wzy-3.webp", "alt": "交我吃"},
+        {"src": "/works/wzy-4.webp", "alt": "交我赛"},
+        {"src": "/works/wzy-5.webp", "alt": "光与回声"}
       ]
     },
     {

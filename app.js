@@ -79,29 +79,9 @@
       action: "在线体验"
     },
     23: {
-      play: "骑车穿过校园，推门进教室、翻开立体书的三维校园漫游。",
-      primaryLabel: "作品链接",
-      action: "打开作品"
-    },
-    24: {
-      play: "把三维校园做成开放世界游戏：找伞、追单车，支持最多 6 人联机。",
-      primaryLabel: "作品链接",
-      action: "打开作品"
-    },
-    25: {
-      play: "按预算、距离和当餐口味，从两校区 779 道菜里推荐一餐。",
-      primaryLabel: "作品链接",
-      action: "打开作品"
-    },
-    26: {
-      play: "把公众号里的赛事通知汇到一处，筛选、看原文、收藏与组队。",
-      primaryLabel: "作品链接",
-      action: "打开作品"
-    },
-    27: {
-      play: "为视障与听障玩家设计的双人分屏解谜，一人看图案、一人听声音。",
-      primaryLabel: "中文试玩",
-      action: "中文试玩"
+      play: "五件校园作品：三维校园漫游、校园开放世界游戏、选餐助手、赛事组队和无障碍双人解谜。",
+      primaryLabel: "个人主页",
+      action: "打开个人主页"
     }
   };
 
@@ -397,6 +377,10 @@
     const primary = isAbsent ? null : getPrimaryLink(work, pres);
     const links = Array.isArray(work.links) ? work.links : [];
     const extraLinks = links.filter((l) => !primary || l.url !== primary.url || l.label !== primary.label);
+    // 带 ①–⑤ 序号的入口链接单独成组，紧跟主按钮展示（与视频/开源等辅助链接区分）
+    const ENTRY_LABEL_RE = /^[①②③④⑤]/;
+    const entryLinks = extraLinks.filter((l) => ENTRY_LABEL_RE.test(String(l.label || "").trim()));
+    const auxLinks = extraLinks.filter((l) => !ENTRY_LABEL_RE.test(String(l.label || "").trim()));
 
     const row = document.createElement("article");
     row.className = `work-row${isVoted ? " is-voted" : ""}${isAbsent ? " is-absent" : ""}${isExpanded ? " is-expanded" : ""}`;
@@ -407,7 +391,14 @@
       .map((tag) => `<span class="tag">${escapeHtml(tag)}</span>`)
       .join("");
 
-    const extraHtml = extraLinks
+    const entryHtml = entryLinks
+      .map(
+        (link) =>
+          `<a class="work-entry-link" href="${escapeHtml(link.url)}" target="_blank" rel="noopener">${escapeHtml(link.label)} <span class="arrow" aria-hidden="true">↗</span></a>`
+      )
+      .join("");
+
+    const extraHtml = auxLinks
       .map(
         (link) =>
           `<a class="work-extra-link" href="${escapeHtml(link.url)}" target="_blank" rel="noopener">${escapeHtml(link.label)} ↗</a>`
@@ -455,6 +446,7 @@
           ${voteHtml}
           <button type="button" class="work-detail-btn" aria-expanded="${isExpanded ? "true" : "false"}" aria-controls="work-detail-${work.no}">${isExpanded ? "收起" : "详情"}</button>
         </div>
+        ${entryHtml ? `<div class="work-entries" role="group" aria-label="作品入口">${entryHtml}</div>` : ""}
         <div id="work-detail-${work.no}" class="work-detail"${isExpanded ? "" : " hidden"}>
           <p class="work-detail-summary">${escapeHtml(work.summary || "")}</p>
           ${tagsHtml ? `<div class="work-tags">${tagsHtml}</div>` : ""}
