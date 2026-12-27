@@ -396,6 +396,7 @@
       "summary": "帮用户解放双手、理清多道备菜思路的厨房智能体：智能菜谱（为宝妈、减脂人群定制菜谱，显示维生素、脂肪、蛋白质等营养含量）、食材管理（拍冰箱识别食材，编辑数量后推荐食谱，做完饭自动调整余量）、厨房智能体（梳理多道备菜思路、计时、安排烹饪顺序，语音对话答疑和翻页菜谱）、我的好友与社区（分享饭菜、查看对方近期饮食）、小怪商店（完成每日任务、配餐营养结算锅币，购买小怪物）。Slogan：帮你吃得更健康、更营养，让烹饪充满陪伴与乐趣。",
       "tags": ["AI 产品", "智能体", "厨房"],
       "links": [
+        {"label": "在线体验", "url": "https://cookmon-bailian-live.truepineapple4.chatgpt.site/"},
         {"label": "Cookmon", "url": "https://hcncmho2lkl5.feishu.cn/wiki/PXaawC7X6ifsTMkE3p6c9n7MnP8"},
         {"label": "小珠", "url": "https://hcncmho2lkl5.feishu.cn/wiki/DLtawbEnuiyMA3k6uIvcaUVDn5e"},
         {"label": "OS Agent 演示", "url": "https://youtu.be/xrIfxKnDuhI"}

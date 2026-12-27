@@ -65,8 +65,8 @@
     },
     15: {
       play: "帮人理清多道备菜思路的厨房智能体：智能菜谱、食材管理、语音答疑。",
-      primaryLabel: "Cookmon",
-      action: "打开 Cookmon"
+      primaryLabel: "在线体验",
+      action: "在线体验"
     },
     14: {
       play: "开月球车在月面漫游的 3D 网页游戏，单人探索或多人联机，探测黑洞、打卡地标。",
