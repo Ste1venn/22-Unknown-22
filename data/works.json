@@ -79,7 +79,10 @@
       ],
       "attending": true,
       "images": [
-        {"src": "/works/shelter-1.webp", "alt": "Shelter 节奏音游首页"}
+        {"src": "/works/shelter-poster.webp", "alt": "Shelter 海报"},
+        {"src": "/works/shelter-frame-3.webp", "alt": "Shelter 实机"},
+        {"src": "/works/shelter-frame-10.webp", "alt": "Shelter 实机"},
+        {"src": "/works/shelter-frame-18.webp", "alt": "Shelter 实机"}
       ]
     },
     {
@@ -123,6 +126,25 @@
       ]
     },
     {
+      "no": 24,
+      "name": "ShiritaiBot-Devs",
+      "title": "ShiritaiBot — 住进消息平台的主动型 Agent 框架",
+      "summary": "开源主动型 AI Agent 框架：把 Agent 接入 QQ、飞书等日常聊天软件，让它理解群里正在讨论的事情——讨论结束后一句「就按刚才说的方案做吧」，它就带着上下文调用电脑上的 Codex、Claude Code 等工具开始工作。包含复合记忆层、网页搜索、日程管理、情感陪伴，以及从事件出发的 Proactive 工作流：即使你没有打开任何 AI 软件，它依然在工作。",
+      "tags": ["在线 Demo", "开源代码", "Agent", "Proactive"],
+      "links": [
+        {"label": "项目官网", "url": "https://shiritaibot.dev/"},
+        {"label": "开源代码", "url": "https://github.com/ShiritaiBot-Devs/ShiritaiBot"},
+        {"label": "文档", "url": "https://shiritaibot.dev/docs"},
+        {"label": "插件市场", "url": "https://plugin.shiritaibot.com/"}
+      ],
+      "attending": true,
+      "images": [
+        {"src": "/works/shiritaibot-1.webp", "alt": "ShiritaiBot 官网"},
+        {"src": "/works/shiritaibot-2.webp", "alt": "Proactive Agent"},
+        {"src": "/works/shiritaibot-3.webp", "alt": "Proactive 工作流"}
+      ]
+    },
+    {
       "no": 1,
       "name": "zeyumike",
       "title": "DexFLEX — 机器人灵巧手通用控制器",
@@ -150,12 +172,18 @@
     {
       "no": 4,
       "name": "Daniel",
-      "title": "棋童 chesstong.top",
-      "summary": "面向低龄初学者的国际象棋学习网站，把走法小游戏、习题讲解和对战放在一起；接入 Stockfish 与千问模型，并加入棋盘数据和合法走法校验避免 AI 编造走法。已在重庆渝中区国际象棋协会小规模使用。",
-      "tags": ["在线 Demo", "开源代码"],
+      "title": "棋童 ChessTong — 让学员学会理解每一步棋",
+      "summary": "面向国际象棋学习者的开源学习平台：学棋子走法、练棋题、和 AI 或朋友对弈。做题时系统判断走法，并结合 Stockfish 的分析生成 AI 讲解，帮初学者理解局面；老师和家长可以布置任务、查看学员的学习情况。目前已在重庆渝中区国际象棋协会小规模使用。",
+      "tags": ["在线 Demo", "开源代码", "AI 教学"],
       "links": [
-        {"label": "网站", "url": "https://chesstong.top"},
-        {"label": "GitHub", "url": "https://github.com/nianqian639-art/chesstong"}
+        {"label": "项目官网", "url": "https://chesstong.top/"},
+        {"label": "开始训练", "url": "https://chesstong.top/app?trial=1"},
+        {"label": "开源代码", "url": "https://github.com/nianqian639-art/chesstong"}
+      ],
+      "images": [
+        {"src": "/works/chesstong-1.webp", "alt": "棋童官网"},
+        {"src": "/works/chesstong-2.webp", "alt": "功能介绍"},
+        {"src": "/works/chesstong-3.webp", "alt": "试用训练中心"}
       ],
       "attending": true
     },

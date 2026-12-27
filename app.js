@@ -29,8 +29,8 @@
       action: "在线体验"
     },
     4: {
-      play: "给低龄初学者学国际象棋：走法小游戏、习题讲解和对战。",
-      primaryLabel: "网站",
+      play: "面向国际象棋学习者的开源平台：走法、棋题、对弈，AI 结合 Stockfish 讲解每一步。",
+      primaryLabel: "项目官网",
       action: "打开棋童"
     },
     5: {
@@ -82,6 +82,11 @@
       play: "五件校园作品：三维校园漫游、校园开放世界游戏、选餐助手、赛事组队和无障碍双人解谜。",
       primaryLabel: "个人主页",
       action: "打开个人主页"
+    },
+    24: {
+      play: "住进 QQ、飞书里的主动型 Agent，一句话就带着上下文调用 Codex / Claude Code 干活。",
+      primaryLabel: "项目官网",
+      action: "打开项目官网"
     }
   };
 
