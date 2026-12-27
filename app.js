@@ -68,6 +68,11 @@
       primaryLabel: "Cookmon",
       action: "打开 Cookmon"
     },
+    14: {
+      play: "开月球车在月面漫游的 3D 网页游戏，单人探索或多人联机，探测黑洞、打卡地标。",
+      primaryLabel: "在线试玩",
+      action: "在线试玩"
+    },
     21: {
       play: "打开网页就玩的节奏音游，跟着《Shelter》的节拍点击转向。",
       primaryLabel: "在线体验",

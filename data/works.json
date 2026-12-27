@@ -255,6 +255,22 @@
       "attending": true
     },
     {
+      "no": 14,
+      "name": "aikangly",
+      "title": "3D 游戏 — Moon（月面漫游 · LUNA 07）",
+      "summary": "开月球车在月面漫游的 3D 网页游戏：支持单人探索和公共月面多人联机，可下车步行、用探测仪找黑洞、打卡地标与静海中继站，带氮气加速、刹车和车辆耐久；浏览器直接打开就能玩。",
+      "tags": ["游戏", "在线 Demo", "多人联机", "3D"],
+      "links": [
+        {"label": "在线试玩", "url": "https://aikangly.com/moon/"}
+      ],
+      "attending": true,
+      "images": [
+        {"src": "/works/moon-1.webp", "alt": "月面漫游 · LUNA 07 首页"},
+        {"src": "/works/moon-2.webp", "alt": "月面驾驶：HUD 与地标探测"},
+        {"src": "/works/moon-3.webp", "alt": "驾驶月球车前进"}
+      ]
+    },
+    {
       "no": 22,
       "name": "WSWZhh",
       "title": "人生大管家 — 把人生过成关卡的游戏化 App",
@@ -370,17 +386,6 @@
       "links": [
         {"label": "Vibe Records", "url": "https://music.yzgl.work/"},
         {"label": "个人主页", "url": "https://x7k2m.yzgl.work/#/"}
-      ],
-      "attending": true
-    },
-    {
-      "no": 14,
-      "name": "aikangly",
-      "title": "3D 游戏 — Moon",
-      "summary": "一款网页 3D 游戏，在线可玩。",
-      "tags": ["游戏", "在线 Demo"],
-      "links": [
-        {"label": "在线试玩", "url": "https://aikangly.com/moon/"}
       ],
       "attending": true
     },
