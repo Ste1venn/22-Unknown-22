@@ -214,6 +214,24 @@
       ]
     },
     {
+      "no": 4,
+      "name": "Daniel",
+      "title": "棋童 ChessTong — 让学员学会理解每一步棋",
+      "summary": "面向国际象棋学习者的开源学习平台：学棋子走法、练棋题、和 AI 或朋友对弈。做题时系统判断走法，并结合 Stockfish 的分析生成 AI 讲解，帮初学者理解局面；老师和家长可以布置任务、查看学员的学习情况。目前已在重庆渝中区国际象棋协会小规模使用。",
+      "tags": ["在线 Demo", "开源代码", "AI 教学"],
+      "links": [
+        {"label": "项目官网", "url": "https://chesstong.top/"},
+        {"label": "开始训练", "url": "https://chesstong.top/app?trial=1"},
+        {"label": "开源代码", "url": "https://github.com/nianqian639-art/chesstong"}
+      ],
+      "images": [
+        {"src": "/works/chesstong-1.webp", "alt": "棋童官网"},
+        {"src": "/works/chesstong-2.webp", "alt": "功能介绍"},
+        {"src": "/works/chesstong-3.webp", "alt": "试用训练中心"}
+      ],
+      "attending": true
+    },
+    {
       "no": 1,
       "name": "zeyumike",
       "title": "DexFLEX — 机器人灵巧手通用控制器",
@@ -235,24 +253,6 @@
         {"label": "PlateRelay", "url": "https://platerelay.app"},
         {"label": "GitHub", "url": "https://github.com/PlateRelay/PlateRelay"},
         {"label": "PinVerse 笔记", "url": "https://xhslink.com/o/2xfXZsq52Oo"}
-      ],
-      "attending": true
-    },
-    {
-      "no": 4,
-      "name": "Daniel",
-      "title": "棋童 ChessTong — 让学员学会理解每一步棋",
-      "summary": "面向国际象棋学习者的开源学习平台：学棋子走法、练棋题、和 AI 或朋友对弈。做题时系统判断走法，并结合 Stockfish 的分析生成 AI 讲解，帮初学者理解局面；老师和家长可以布置任务、查看学员的学习情况。目前已在重庆渝中区国际象棋协会小规模使用。",
-      "tags": ["在线 Demo", "开源代码", "AI 教学"],
-      "links": [
-        {"label": "项目官网", "url": "https://chesstong.top/"},
-        {"label": "开始训练", "url": "https://chesstong.top/app?trial=1"},
-        {"label": "开源代码", "url": "https://github.com/nianqian639-art/chesstong"}
-      ],
-      "images": [
-        {"src": "/works/chesstong-1.webp", "alt": "棋童官网"},
-        {"src": "/works/chesstong-2.webp", "alt": "功能介绍"},
-        {"src": "/works/chesstong-3.webp", "alt": "试用训练中心"}
       ],
       "attending": true
     },
