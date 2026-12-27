@@ -237,6 +237,24 @@
       ]
     },
     {
+      "no": 29,
+      "name": "Tom",
+      "title": "上渔 FishOn — 你的专属钓鱼助手",
+      "summary": "面向钓鱼人的智能钓鱼 App（iOS / Android）：基于当前位置与天气一键生成今日钓鱼策略——选定钓点后展开「24 小时趋势」，对照风速风向、气压等看什么时候出钓；实钓模式提供水域标点、AI 实景钓点推荐、智能选装备与拍照识鱼；还有「电子鱼缸」，把每条渔获养进缸里，喂食、记日志、收集图鉴。收竿了，快乐继续。",
+      "tags": ["在线 Demo", "App", "AI 应用"],
+      "links": [
+        {"label": "下载 App", "url": "https://download.bjshangyu.cn/"},
+        {"label": "Android 下载", "url": "https://www.pgyer.com/shangyu-android-d"}
+      ],
+      "images": [
+        {"src": "/works/fishon-1.webp", "alt": "上渔：24 小时趋势"},
+        {"src": "/works/fishon-2.webp", "alt": "上渔：出钓计划"},
+        {"src": "/works/fishon-3.webp", "alt": "上渔：今日推荐鱼种"},
+        {"src": "/works/fishon-4.webp", "alt": "上渔：电子鱼缸"}
+      ],
+      "attending": true
+    },
+    {
       "no": 22,
       "name": "WSWZhh",
       "title": "人生大管家 — 把人生过成关卡的游戏化 App",
